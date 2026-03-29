@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Incluir jQuery localmente -->
+    <script src="libs/jquery-3.6.0.min.js"></script>  
+
+    <!-- Incluir jQuery remoto -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>  
+</head>
+<body>
+
+    <article>Articulo 1</article>
+    <article>Articulo 2</article>
+    <article>Articulo 3</article>
+    
+
+    <script>
+        $(document).ready(function(){
+
+
+            // RECORRER 
+            $each(collection, function(index, value){
+
+            });
+
+            // RECORRER + SELECTOR
+            $(article).$each(collection, function(index, value){
+
+            });
+
+            // RECORRER + ARRAY
+            var array = ["manzana", "platano", "cereza"];
+
+            $each(array, function(index, value){
+                console.log("El índice es: " + index + ", el valor es:" + value);
+            });
+
+            // RECORRER + ARRAY + SELECTOR
+            var array = ["manzana", "platano", "cereza"];
+
+            $(p).$each(array, function(index, value){
+                console.log("El párrafo número " + (index + 1) + "tiene el siguiente contenido: " + $(element).text());
+            });
+
+
+
+        });
+    </script>
+    
+</body>
+</html>

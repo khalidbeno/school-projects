@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: blue;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Contenedor principal para centrar contenido */
+.contenedor {
+    max-width: 1200px;
+    margin: 0 auto; /* Centra el contenido en la página */
+    padding: 0 15px; /* Añade espacio en los lados */
+}
+
+nav {
+    background-color: rgb(11, 11, 105);
+    padding: 0 10px;
+    display: flex;
+    justify-content: space-between; /* Distribuye los elementos a lo largo del espacio */
+    position: fixed;
+    z-index: 1;
+    width: 100%;
+}
+
+.navegacion {
+    color: rgb(192, 121, 145);
+    margin: 15px;
+}
+
+/* Imagen principal */
+img {
+    width: 100%;
+    max-width: 100%; /* Limita el ancho para que no se estire más allá de su contenedor */
+}
+
+.frase p {
+    position: absolute;
+    top: 30%;
+    right: 15%;
+    background-color: blue;
+    border-radius: 100px;
+    color: palevioletred;
+    width: 15em;
+    text-align: center;
+}
+
+.enlace {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: blue;
+    color: palevioletred;
+    border-radius: 10px;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    color: black;
+}
+
+.linea-roja, .linea-roja_2 {
+    width: 15em;
+    border: solid 1px red;
+    margin: 0 auto; /* Centra las líneas */
+}
+
+/* Imágenes en fila */
+.img {
+    display: flex;
+    justify-content: center;
+    gap: 5%; /* Espacio entre las imágenes */
+    margin: 20px auto;
+}
+
+.img div img {
+    width: 100%; /* Ajusta automáticamente dentro del contenedor */
+    max-width: 150px;
+    height: auto; /* Mantiene la proporción */
+}
+
+.img h3 {
+    text-align: center;
+    color: black;
+}
+
+/* Parrafos con imagen flotante */
+.parrafos img {
+    float: left;
+    width: 13%;
+    margin-right: 5%;
+}
+
+.juntos {
+    padding: 10px;
+    color: black;
+}
+
+.separados {
+    margin-left: 18%;
+    color: black;
+}
+
+/* Formato para el primer caracter de los parrafos */
+.parrafos p::first-letter {
+    color: pink;
+    font-size: 2em;
+    border-right: 1px solid black;
+    border-bottom: 1px solid black;
+    padding-right: 10px;
+}
+
+/* Galería de imágenes */
+.imagenes4 {
+    position: relative;
+    width: 70%;
+    margin: 20px auto;
+}
+
+.imagenes4 img {
+    width: 20%; /* Ajusta para mostrar varias en una fila */
+    max-width: 120px;
+    height: auto;
+    float: left;
+}
+
+.redes img {
+    width: 20px;
+    float: right;
+}
+
+.redes {
+    position: relative;
+    background-color: blue;
+    color: pink;
+    padding: 10px;
+    text-align: center;
+    
+}

@@ -1,0 +1,118 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+color:blue;
+    font-weight: bold;
+}
+
+nav {
+    background-color: rgb(11, 11, 105);
+    padding:  0 10px;
+    display: flex;
+    position: fixed;
+    z-index: 1;
+    width: 100%;
+}
+
+
+.navegacion {
+    color: rgb(192, 121, 145);
+    margin: 15px;
+}
+
+img{
+    width: 100%;
+    position: relative;
+}
+
+.enlace {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url(/pista.jpg);
+}
+
+.frase p{
+    position: absolute;
+    top: 30%;
+    right: 15%;
+    background-color: blue;
+    border-radius: 100px;
+    color: palevioletred;
+    width: 15%;
+    text-align: center;
+}
+
+
+/* R2 */
+h1{
+    position: relative;
+    text-align: center;
+    color: black;
+}
+
+.linea-roja{
+    border: red solid 1px;
+    width: 20em;
+}
+
+.img{
+    margin-left: 10em;
+    margin-right: 10em;
+    position: relative;
+    text-align: center;
+}
+
+.img div{
+    display: inline-block;
+    width: 20%;
+    margin: 20px;
+ 
+}
+
+.img div img {
+    width: 100px;
+    height: 150px;
+}
+
+h3{
+    color: black;
+    text-align: center;
+}
+
+
+.linea-roja_2{
+    border: red solid 1px;
+    width: 20em;
+}
+
+.parrafos p{
+    color: black;
+}
+
+/* Texto */
+.parrafos{
+    margin: 10%;
+    
+}
+.parrafos p::first-letter{
+    font-size: 2em;
+    color:palevioletred;
+    border-right: 1px solid black;
+    border-bottom: 1px solid black;
+    padding-right: 10px;
+}
+
+.parrafos img{
+    float: left;
+    width: 150px ;
+    height: 200px;
+    margin-left: auto;
+}
+.parrafos p:last-child{
+    clear:left;
+    margin-right: 50%;
+}
